@@ -18,6 +18,10 @@ This adds all new/modified folders/files in the commit stage. If you want to add
 
 > `git add <file_name>`
 
+To add files of a specific extension, for example, all files with `.cpp` extension-
+
+> `git add *.cpp`
+
 > `git commit -m "commit message"`
 
 Insert a useful commit message. The commit message should be simple and it should explain what feature/s you are trying to implement with the newly committed files.
