@@ -1,4 +1,4 @@
-Welcome to the Git-basics wiki!
+# Welcome to the Git-basics wiki!
 
 I remember, when I was doing projects in undergrad life, I used to use git. But my practice was not healthy. I had less knowledge of git and more fear of git. Coming to the software industry, I started to have a good practice of git. And like most others, I discovered this is such a useful thing! Why didn't use it more before! 
 
@@ -7,3 +7,4 @@ In this wiki, I tried to assemble a few important git basics that will come to u
 * [Create a repository and link with local](https://github.com/Anjum219/Git-basics/wiki/Create-a-new-repository-and-link-with-local)
 * [Work with a remote branch](https://github.com/Anjum219/Git-basics/wiki/Working-with-remote-branch)
 * [How to fetch code for reviewing a PR](https://github.com/Anjum219/Git-basics/wiki/How-to-fetch-code-for-reviewing-a-PR)
+* [How to resolve merge conflict](https://github.com/Anjum219/Git-basics/wiki/How-to-resolve-merge-conflict)
