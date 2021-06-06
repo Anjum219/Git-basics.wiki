@@ -1,4 +1,4 @@
-`git branch` is a very useful way when we work with collaboration. We keep a remote repository. We fork and clone the repository. We already have a branch named master. We should create separate branch to work on a separate feature and then finally integrate the branch with the master branch.
+**git branch** is a very useful way when we work with collaboration. We keep a remote repository. We `fork` and `clone` the repository. We already have a branch named **master**. We should create separate branch to work on a separate feature and then finally integrate the branch with the master branch.
 
 To create a branch and checkout to it-
 
