@@ -6,3 +6,4 @@ In this wiki, I tried to assemble a few important git basics that will come to u
 
 * [Create a repository and link with local](https://github.com/Anjum219/Git-basics/wiki/Create-a-new-repository-and-link-with-local)
 * [Work with a remote branch](https://github.com/Anjum219/Git-basics/wiki/Working-with-remote-branch)
+* [How to fetch code for reviewing a PR](https://github.com/Anjum219/Git-basics/wiki/How-to-fetch-code-for-reviewing-a-PR)
