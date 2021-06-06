@@ -10,3 +10,4 @@ In this wiki, I tried to assemble a few important git basics that will come to u
 * [How to resolve merge conflict](https://github.com/Anjum219/Git-basics/wiki/How-to-resolve-merge-conflict)
 * [Branching and working](https://github.com/Anjum219/Git-basics/wiki/Branching-and-working)
 * [Common mistakes and recovery](https://github.com/Anjum219/Git-basics/wiki/Common-mistakes-and-recovery)
+* [Useful git stash commands](https://github.com/Anjum219/Git-basics/wiki/Useful-git-stash-commands)
