@@ -11,3 +11,4 @@ In this wiki, I tried to assemble a few important git basics that will come to u
 * [Branching and working](https://github.com/Anjum219/Git-basics/wiki/Branching-and-working)
 * [Common mistakes and recovery](https://github.com/Anjum219/Git-basics/wiki/Common-mistakes-and-recovery)
 * [Useful git stash commands](https://github.com/Anjum219/Git-basics/wiki/Useful-git-stash-commands)
+[Fun with git rebase interactive](https://github.com/Anjum219/Git-basics/wiki/Fun-with-git-rebase-interactive)
