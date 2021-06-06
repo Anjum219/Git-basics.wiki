@@ -1,4 +1,4 @@
-# Welcome to the Git-basics wiki!
+## _Welcome to the Git-basics wiki!_
 
 I remember, when I was doing projects in undergrad life, I used to use git. But my practice was not healthy. I had less knowledge of git and more fear of git. Coming to the software industry, I started to have a good practice of git. And like most others, I discovered this is such a useful thing! Why didn't use it more before! 
 
