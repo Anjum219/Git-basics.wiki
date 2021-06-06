@@ -18,7 +18,9 @@ This will create a branch at your local with the same name as the name of the re
 ## For future working on that remote
 
 > `git fetch <remote_name> <branch_name>`
+
 > `git checkout <branch_name>`
+
 > `git merge <remote_name>/<branch_name> --ff-only`
 
   or if you had made your own changes to that branch, instead of using `merge`, use-
