@@ -1,1 +1,1 @@
-Hope you have fun!
+Hope you have fun using git!
