@@ -1,1 +1,1 @@
-Hope this helps you use git!
+Hope you have fun!
