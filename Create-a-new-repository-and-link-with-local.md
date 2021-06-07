@@ -2,9 +2,9 @@ Create a new repository on GitHub. To avoid errors, do not initialize the new re
 
 Open terminal or git bash and write the following commands
 
-```
-git init
-```
+> ```
+> git init
+> ```
 
 A local git instance is created with this command.
 
