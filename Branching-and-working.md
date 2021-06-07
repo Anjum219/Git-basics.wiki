@@ -2,15 +2,21 @@
 
 To create a branch and checkout to it-
 
-> `git checkout -b <branch_name>`
+```
+git checkout -b <branch_name>
+```
 
 To checkout (switch) to any branch-
 
-> `git checkout <branch_name>`
+```
+git checkout <branch_name>
+```
 
 To see all the branches-
 
-> `git branch`
+```
+git branch
+```
 
 To delete a branch locally which is merged with the remote branch
 
