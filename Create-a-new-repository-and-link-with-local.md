@@ -10,7 +10,7 @@ A local git instance is created with this command.
 
 Now copy the remote link from repository clipboard and use it to link with local.
 
-> `git remote add origin https://github.com/<user_name>/<repository_name>.git`
+`git remote add origin https://github.com/<user_name>/<repository_name>.git`
 
 Repository is added to local instance. Notice that, you are naming your remote as **origin**. Now to push the contents of local machine to the remote repository each time, you have to add, commit and push
 
