@@ -8,7 +8,8 @@ git remote add <remote_name> <HTTPS/SSH link>
 
 This adds the remote repository in the local branch you are in. Now fetch the code from the remote-
 
-```git fetch <remote_name>
+```
+git fetch <remote_name>
 ```
 
 Remember, you don't want to merge the code of the PR with your local  branch. git fetch brings the code to you but don't merges with you. So, don't do "git pull <remote_name> <branch_name>". Now to run the code and work with it locally, do
