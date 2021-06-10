@@ -23,6 +23,12 @@ If you stage your changes in some files that you don't wanna commit, you can uns
 ```
 git restore --staged <file_name>
 ```
+
+You may want to discard some changes that is not staged yet. Removing the `--staged` flag will be enough in that case.
+
+```
+git restore <file_name>
+```
   
 You may have some untracked files, not yet added to the working tree. Suppose, you don't need these modifications. These changes are not staged or committed, so how can we discard them? By using git clean
 
