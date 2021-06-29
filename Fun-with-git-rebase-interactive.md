@@ -1,12 +1,12 @@
 To access a lot of features in git interactive mode-
 
-```
+```gitignore
 git rebase -i HEAD~<no_of_commits>
 ```
   
 Or checkout in your branch and
 
-```
+```gitignore
 git rebase -i master
 ```
   
