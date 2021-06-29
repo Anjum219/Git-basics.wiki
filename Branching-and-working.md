@@ -2,30 +2,30 @@
 
 To create a branch and checkout to it-
 
-```
+```gitignore
 git checkout -b <branch_name>
 ```
 
 To checkout (switch) to any branch-
 
-```
+```gitignore
 git checkout <branch_name>
 ```
 
 To see all the branches-
 
-```
+```gitignore
 git branch
 ```
 
 To delete a branch locally which is merged with the remote branch
 
-```
+```gitignore
 git branch -d <branch_name>
 ```
   
 If the branch is not merged yet,
 
-```
+```gitignore
 git branch -D <branch_name>
 ```
