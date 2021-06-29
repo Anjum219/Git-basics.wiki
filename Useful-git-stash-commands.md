@@ -1,10 +1,4 @@
-git stash is very useful when you are working in a branch and you need to switch to a different branch immediately. You are not ready to commit your code yet. Here comes the helping hand of _git stash_. At first, just stage the files
-
-```
-git add .
-```
-  
-Now all your files are staged. You will use git stash now
+git stash is very useful when you are working in a branch and you need to switch to a different branch immediately. You are not ready to stage or commit your code yet. Here comes the helping hand of _git stash_.
 
 ```
 git stash
