@@ -1,6 +1,6 @@
 Mistakes gonna happen when we start using git. We don't know clearly what a command does, but still we use it. Sometimes we get unexpected results and then understand, oh this is how the command is supposed to work. But in the meantime, we did some terrible mistakes. If you face this, you are lucky. Because, you are going to learn how to recover the mistakes and it will go a long way!
 
-Let's start by rollbacking commits. You may have a typo in your commit. Or you may not be ready to commit yet. But you want tokeep the changes. So do this-
+Let's start by rollbacking commits. You may have a typo in your commit. Or you may not be ready to commit yet. But you want to keep the changes. So do this-
 
 ```gitignore
 git reset --soft HEAD~<number_of_commits>
