@@ -15,3 +15,4 @@ In this wiki, I tried to assemble a few important git basics that will come to u
 * [Revert and forget](https://github.com/Anjum219/Git-basics/wiki/Revert-and-forget)
 * [Cherrypicking](https://github.com/Anjum219/Git-basics/wiki/Cherrypicking)
 * [Deleted accidentally](https://github.com/Anjum219/Git-basics/wiki/Deleted-accidentally%3F)
+* [Debug commit with git bisect](https://github.com/Anjum219/Git-basics/wiki/Debug-commit-with-git-bisect)
