@@ -23,6 +23,6 @@ Now git will know that commit `x` was good, current commit is bad, so it will mo
 
 Keep testing and marking this way until you finally find the commit that caused the pain in your a**. Thank git and write-
 ```gitignore
-git bisectt reset
+git bisect reset
 ```
 BTW, anytime you feel, bisecting is done, I wanna get out of bisect, run this reset command.
