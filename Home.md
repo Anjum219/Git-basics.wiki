@@ -17,3 +17,4 @@ In this wiki, I tried to assemble a few important git basics that will come to u
 * [Deleted accidentally](https://github.com/Anjum219/Git-basics/wiki/Deleted-accidentally%3F)
 * [Debug commit with git bisect](https://github.com/Anjum219/Git-basics/wiki/Debug-commit-with-git-bisect)
 * [Undo rebase](https://github.com/Anjum219/Git-basics/wiki/Undo-rebase)
+* [Shortcuts in git](https://github.com/Anjum219/Git-basics/wiki/git-shortcuts)
